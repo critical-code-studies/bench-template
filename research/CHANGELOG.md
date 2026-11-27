@@ -2,6 +2,10 @@
 
 Changes to the research bench (`research/`). The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`); this file records the versions published, newest first.
 
+## 0.1.180 (2026-11-27)
+
+- kit 1.9.14: Edit writes a marker moved a few words on as one entry
+
 ## 0.1.179 (2026-11-27)
 
 - kit 1.9.13: Book goes to a page by its name
