@@ -30,6 +30,9 @@
       inside: 'The files of each version as held, divided into lines; nothing is run.',   // EDIT
       sources: 'An invented example: two versions of a small Python program. Details under Versions.',   // EDIT
       code: 'https://github.com/critical-code-studies/bench-template',   // EDIT
+      // the card a site shows when a link to the bench is posted (kit/tools/release.js writes it into index.html):
+      // description is the line under the title; image a PNG or JPEG in the bench, 1200 × 630 (the kit's picture without one)
+      card: { description: 'A working bench for the critical reading of source code: read, compare, trace the versions, annotate and export.' },   // EDIT, and add image: 'img/card.png', alt: '…'
       catalogue: { skip: [], held: 'held as source' }
     },
     // the default colour theme's name, and the accent of figures exported on black and on white
