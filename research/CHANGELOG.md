@@ -2,6 +2,10 @@
 
 Changes to the research bench (`research/`). The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`); this file records the versions published, newest first.
 
+## 0.1.182 (2026-12-02)
+
+- kit 1.9.16: two colour themes from the Abliteration Lens (Lens; Lens, dark)
+
 ## 0.1.181 (2026-11-27)
 
 - kit 1.9.15: the bench's preview card (about.card), written into index.html at release
